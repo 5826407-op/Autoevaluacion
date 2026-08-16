@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="QuizNatt.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Quiz de Independencia de El Salvador" 
+                   FontSize="22" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" 
+                   HorizontalTextAlignment="Center" />
+
+            <!-- PREGUNTA 1 -->
+            <Frame BorderColor="Gray" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="1. ¿En qué año se firmó el Acta de Independencia?" FontAttributes="Bold" />
+                    <RadioButton x:Name="P1_A" Content="A) 1811" GroupName="P1" />
+                    <RadioButton x:Name="P1_B" Content="B) 1821" GroupName="P1" />
+                    <RadioButton x:Name="P1_C" Content="C) 1900" GroupName="P1" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- PREGUNTA 2 -->
+            <Frame BorderColor="Gray" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="2. ¿En qué mes se celebra la Independencia?" FontAttributes="Bold" />
+                    <RadioButton x:Name="P2_A" Content="A) Septiembre" GroupName="P2" />
+                    <RadioButton x:Name="P2_B" Content="B) Agosto" GroupName="P2" />
+                    <RadioButton x:Name="P2_C" Content="C) Noviembre" GroupName="P2" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- PREGUNTA 3 -->
+            <Frame BorderColor="Gray" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="3. ¿Quién es considerado un prócer de la independencia salvadoreña?" FontAttributes="Bold" />
+                    <RadioButton x:Name="P3_A" Content="A) José Matías Delgado" GroupName="P3" />
+                    <RadioButton x:Name="P3_B" Content="B) Gerardo Barrios" GroupName="P3" />
+                    <RadioButton x:Name="P3_C" Content="C) Francisco Morazán" GroupName="P3" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Evaluar Quiz" 
+                    Clicked="OnEvaluarQuizClicked" 
+                    BackgroundColor="DarkBlue" 
+                    TextColor="White" />
+
+            <Label x:Name="ResultadoLabel" 
+                   Text="Puntuación: -" 
+                   FontSize="18" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

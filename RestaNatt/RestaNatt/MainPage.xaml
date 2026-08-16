@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RestaNatt.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15" VerticalOptions="Center">
+
+            <Label Text="Ejercicio: Diferencia de Edades" 
+                   FontSize="24" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" />
+
+            <Entry x:Name="Edad1Entry" 
+                   Placeholder="Ingrese la edad de la primera persona" 
+                   Keyboard="Numeric" />
+
+            <Entry x:Name="Edad2Entry" 
+                   Placeholder="Ingrese la edad de la segunda persona" 
+                   Keyboard="Numeric" />
+
+            <Button Text="Calcular Diferencia" 
+                    Clicked="OnCalcularDiferenciaClicked" 
+                    BackgroundColor="DarkBlue" 
+                    TextColor="White" />
+
+            <Label x:Name="ResultadoLabel" 
+                   Text="Diferencia: " 
+                   FontSize="18" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
